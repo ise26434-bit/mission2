@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script> 
+      // Student Grade Calculator
+
+// 1. Get student name (default parameter)
+function getStudentName(name = "Unknown Student") {
+    return name;
+}
+
+// 2. Add all scores (rest parameter)
+function totalMarks(...marks) {
+    let total = 0;
+
+    for (let mark of marks) {
+        total += mark;
+    }
+
+    return total;
+}
+
+// 3. Count subjects
+const countSubjects = (...marks) => {
+    return marks.length;
+};
+
+// 4. Calculate average
+function average(total, subjects) {
+    return total / subjects;
+}
+
+// 5. Find grade
+function findGrade(avg) {
+    if (avg >= 90) {
+        return "A";
+    } else if (avg >= 80) {
+        return "B";
+    } else if (avg >= 70) {
+        return "C";
+    } else if (avg >= 60) {
+        return "D";
+    } else {
+        return "F";
+    }
+}
+
+// 6. Check pass or fail
+const checkResult = (avg) => {
+    return avg >= 50 ? "Pass" : "Fail";
+};
+
+// 7. Callback function
+function displayResult(callback) {
+    callback();
+}
+
+// 8. Show student report
+function studentReport(name, avg, grade, result) {
+    console.log("Student:", name);
+    console.log("Average:", avg);
+    console.log("Grade:", grade);
+    console.log("Result:", result);
+}
+
+
+// Main Program
+
+let student = getStudentName("Inas");
+
+let total = totalMarks(85, 90, 78, 88, 92);
+
+let subjects = countSubjects(85, 90, 78, 88, 92);
+
+let avg = average(total, subjects);
+
+let grade = findGrade(avg);
+
+let result = checkResult(avg);
+
+// Callback
+displayResult(function () {
+    studentReport(student, avg, grade, result);
+});
+    </script>
+</body>
+</html>

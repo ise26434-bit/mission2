@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> <script>
+    const vegetables=["potatoes","cucumbers","lettuce"];
+    vegetables.push("tomatoes");
+   { console.log(vegetables);}
+
+   //to get them as norm text
+      let b=vegetables.join(";"); //? "wont manipulate so u need an outward variable"
+   { console.log(b);}
+
+
+   //length
+    const x =vegetables.length;
+     { console.log(x);}     
+
+
+     //for loop
+     for(let i=0; i< vegetables.length;i++)
+       { console.log(vegetables[i]);} //why[]
+
+//for each loop (arrow ver)  *same thing as for loop
+       vegetables.forEach((vegetables)=> {
+        console.log(vegetables)   
+       })
+
+          //filter
+       const longvegetables=vegetables.filter ((vegetables)=> vegetables.length>7 )  //?
+       console.log(longvegetables);
+    </script>
+</body>
+</html>    //push,pop,shift,unshift,splice
+           //map
